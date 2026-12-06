@@ -8,7 +8,7 @@
         "@type": "SoftwareApplication",
         "name": {{ page.title | jsonify }},
         "description": {{ page.description | jsonify }},
-        "applicationCategory": "UtilitiesApplication",
+        "applicationCategory": {{ page.application_category | default: "UtilitiesApplication" | jsonify }},
         "operatingSystem": "Android {{ page.min_android }}",
         "softwareVersion": {{ page.version | jsonify }},
         "image": {{ page.icon | absolute_url | jsonify }},

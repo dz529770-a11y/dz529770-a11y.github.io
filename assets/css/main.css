@@ -1085,3 +1085,9 @@ html[data-theme="light"] .home-page .platform-web { color: #554295; background: 
   .gallery-image { height: 56dvh; }
   .showcase-open::after { right: 6px; bottom: 6px; padding: 6px 8px; font-size: 0.7rem; }
 }
+
+/* RuStore screenshots retain their full portrait composition. */
+.tankout-showcase { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 700px) {
+  .tankout-showcase { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
+}
